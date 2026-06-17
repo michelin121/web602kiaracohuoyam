@@ -1,0 +1,10 @@
+h1 {
+  font-family: Bodoni MT Black;
+  color: #663366;
+}
+body {
+  background-color: #ffff99;
+}
+a:hover {
+  color: #ffcc66;
+}
